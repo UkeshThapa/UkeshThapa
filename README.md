@@ -15,12 +15,6 @@ Exploring the computational foundations of intelligence and engineering reliable
 - Reinforcement Learning and Decision-Making
 - Probabilistic World Models
 - Causal Reasoning and Hierarchical Learning
-- Multi-Agent Intelligence
 - NeuroAI and Cognitive Systems
 
-## GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UkeshThapa&show_icons=true&hide_rank=true&theme=transparent&hide_border=true" alt="GitHub Statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UkeshThapa&layout=donut&theme=transparent&hide_border=true" alt="Programming Languages"/>
-</p>
