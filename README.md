@@ -8,16 +8,6 @@
 
 Exploring the computational foundations of intelligence and engineering reliable machine learning systems.
 
-## Areas of Work
-
-| ML Engineering (Development) | Fundamental Research (Study) | Applied Research |
-| :--- | :--- | :--- |
-| Software Engineering | Mathematical Foundations | Computer Vision |
-| LLMs & Agentic AI | Reinforcement Learning | Biomedical AI |
-| RAG Systems | Probabilistic Inference | Time-Series Modelling |
-| Model Serving | Active Inference | Environmental AI |
-| Quantization | World Models | Wireless & Sensor AI |
-| MLOps & LLMOps | Representation Learning | Natural Language Processing |
 
 ## Research Interests
 
